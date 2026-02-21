@@ -1,4 +1,4 @@
-# 🚗 Tayara Car Price Predictor
+# Tayara Car Price Predictor
 
 A production-quality Python project that **scrapes**, **cleans**, and **models** used-car listings from [tayara.tn](https://www.tayara.tn) to predict car prices using machine learning.
  
